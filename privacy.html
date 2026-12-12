@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Duopoly</title>
+<style>
+:root { color-scheme: light dark; --ground: #F6F4EE; --surface: #FFFFFF; --ink: #16181C; --muted: #555A63;
+  --line: #D6D1C5; --apple: #9A5800; --google: #0A6E80; }
+@media (prefers-color-scheme: dark) { :root { --ground: #121418; --surface: #1A1D22; --ink: #F4F1E8;
+  --muted: #B4BAC4; --line: #2A2E35; --apple: #FFB547; --google: #5CC8D6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; }
+header .brand { font: 700 1.1rem/1 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .08em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+h1, h2, h3 { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.25; }
+h1 { font-size: 1.75rem; margin: 2rem 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+#apple { color: var(--apple); } #google { color: var(--google); }
+a { color: var(--google); }
+code { font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 .25em; }
+footer { color: var(--muted); font-size: .9rem; padding-bottom: 3rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">DUOPOLY</a><nav><a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a> <a href="setup.html">Connect a store</a></nav></header>
+<main>
+<h1>Privacy policy</h1>
+<p>Duopoly: App Sales Tracker, by KGWorks. Last updated 12 December 2026.</p>
+<p>Duopoly collects nothing. It has no server, no account, no analytics, no ads and no tracking code. Everything it shows is read on your phone, from your own store reports, with keys you make, and KGWorks never sees any of it.</p>
+<h2>What stays on your phone</h2>
+<ul><li><strong>Your store keys</strong>: your App Store Connect key and its IDs, and your Google Play service account's key. On iPhone and iPad they're kept in the Keychain on that device only. On Android the key is encrypted with an Android Keystore key and kept out of backups.</li><li><strong>Your accounts</strong>: each store's vendor number (App Store) or reports bucket (Google Play), so Duopoly knows which reports to ask for.</li><li><strong>Your reports</strong>: the daily reports Duopoly downloads, and the totals it works out from them.</li><li><strong>Your settings</strong>: your currency, Google's fee rate, hidden apps, app codes, the look, and whether you have Pro.</li></ul>
+<p>Your accounts, settings and reports may be included in your phone's own backup (iCloud or your computer on iPhone and iPad, your Google account on Android); keys never are, so a restored phone asks you to reconnect.</p>
+<h2>Where your phone connects</h2>
+<p>Duopoly connects only to:</p>
+<ul><li><strong>Apple</strong> (App Store Connect's API), with your key, to download your Sales and Trends reports.</li><li><strong>Google</strong> (Google's sign-in and Cloud Storage), with your service account's key, to download your Play reports.</li><li><strong>The European Central Bank</strong>, and a public exchange-rate source for currencies the ECB doesn't publish (cdn.jsdelivr.net, and currency-api.pages.dev if that doesn't answer), to convert amounts into your currency.</li></ul>
+<p>These requests carry only what each service needs to answer. The Privacy, Terms and Support links in Settings open these pages, on GitHub Pages, in your browser. Apple's, Google's and the rate sources' own privacy policies cover what they do with a request.</p>
+<h2>Pro</h2>
+<p>Pro is bought through the App Store or Google Play. Apple or Google handles the payment; Duopoly only asks the store whether you own Pro. KGWorks receives no payment details.</p>
+<h2>Sharing</h2>
+<p>Duopoly shares nothing. A CSV export or "Send these steps to my computer" goes only where you send it.</p>
+<h2>Deleting your data</h2>
+<p>Disconnect a store in Settings › Stores to delete its key and reports from the phone. Deleting the app deletes everything it kept.</p>
+<h2>Children</h2>
+<p>Duopoly is a tool for app developers and isn't meant for children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be here with a new date, before any app update that needs it.</p>
+<h2>Contact</h2>
+<p>KGWorks, askkgworks@gmail.com.</p>
+</main>
+<footer>Duopoly: App Sales Tracker, by KGWorks · <a href="mailto:askkgworks@gmail.com">askkgworks@gmail.com</a></footer>
+</body>
+</html>

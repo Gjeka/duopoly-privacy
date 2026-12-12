@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect a store to Duopoly · Duopoly</title>
+<style>
+:root { color-scheme: light dark; --ground: #F6F4EE; --surface: #FFFFFF; --ink: #16181C; --muted: #555A63;
+  --line: #D6D1C5; --apple: #9A5800; --google: #0A6E80; }
+@media (prefers-color-scheme: dark) { :root { --ground: #121418; --surface: #1A1D22; --ink: #F4F1E8;
+  --muted: #B4BAC4; --line: #2A2E35; --apple: #FFB547; --google: #5CC8D6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; }
+header .brand { font: 700 1.1rem/1 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .08em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+h1, h2, h3 { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.25; }
+h1 { font-size: 1.75rem; margin: 2rem 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+#apple { color: var(--apple); } #google { color: var(--google); }
+a { color: var(--google); }
+code { font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 .25em; }
+footer { color: var(--muted); font-size: .9rem; padding-bottom: 3rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">DUOPOLY</a><nav><a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a> <a href="setup.html">Connect a store</a></nav></header>
+<main>
+<h1>Connect a store to Duopoly</h1>
+<p>Duopoly reads your sales reports straight from Apple and Google with a key you make yourself. These are the same steps the app shows, word for word, for doing them on a computer. When you're done, import the key on your phone: Duopoly checks it and keeps it on that phone only.</p>
+<h2 id="apple">App Store</h2>
+<p>About three minutes.</p>
+<h3>1. Make a Team key with the Sales role</h3>
+<p><strong>APP STORE CONNECT</strong>: Users and Access › Integrations › App Store Connect API › Team Keys › Generate API Key</p>
+<ul><li>Name it Duopoly. Under Access, choose Sales and nothing else.</li><li>Only the Account Holder or an Admin can make Team keys. An individual key can't read sales.</li></ul>
+<h3>2. Download the key and note two IDs</h3>
+<p><strong>APP STORE CONNECT</strong>: Team Keys › Download</p>
+<ul><li>Apple lets you download the key only once. Save it to Files.</li><li>The Issuer ID is above the list of keys. The Key ID is in the key's row.</li></ul>
+<h3>3. Find your vendor number</h3>
+<p><strong>APP STORE CONNECT</strong>: Payments and Financial Reports</p>
+<ul><li>It's under your name at the top left: 8 or 9 digits.</li></ul>
+<p>Then, in Duopoly: Import the key.</p>
+<h2 id="google">Google Play</h2>
+<p>About seven minutes, then up to a day while Play applies the permissions.</p>
+<h3>1. Make a service account and its JSON key</h3>
+<p><strong>GOOGLE CLOUD CONSOLE</strong>: IAM &amp; Admin › Service Accounts › Create service account</p>
+<ul><li>Make a new project named Duopoly, then the service account in it. It needs no Cloud roles.</li><li>Open the service account, then Keys › Add key › Create new key › JSON. The key file downloads to your computer.</li></ul>
+<p><strong>Key creation is turned off?</strong> Google Workspace organisations made since May 2024 block JSON keys. Two ways round it:</p>
+<ol><li>Make the Cloud project while signed in with a personal Gmail account. It has no organisation, so nothing blocks the key, and Play Console accepts a service account from any project.</li><li>If you administer the organisation: IAM &amp; Admin › Organization policies › Disable service account key creation › Manage policy › Override parent's policy › Enforcement off › Set policy, for the Duopoly project.</li></ol>
+<h3>2. Invite the service account in Play Console</h3>
+<p><strong>PLAY CONSOLE</strong>: Users and permissions › Invite new users</p>
+<ul><li>Paste the service account's email. It's in its row on Google Cloud's Service Accounts page.</li><li>Choose Account permissions, not one app, so new apps show up too. Tick only these two:</li><li>☐ View app information and download bulk reports (read-only)</li><li>☐ View financial data, orders, and cancellation survey responses</li><li>Press Invite user, then Send invite. Play can take up to a day to apply it; Duopoly keeps checking.</li></ul>
+<h3>3. Copy the reports folder's address</h3>
+<p><strong>PLAY CONSOLE</strong>: Manage account › Play apps reports › Copy Cloud Storage URI</p>
+<ul><li>Press Copy Cloud Storage URI beside any section. If Financial reports is empty, use Statistics.</li><li>No Copy Cloud Storage URI button? Play makes the folder once an app is live in production. Connect the App Store now and come back later.</li></ul>
+<p>Then, in Duopoly: Import the key and the address.</p>
+<h2>Something not working?</h2>
+<p>See <a href="support.html">Support</a>, or write to askkgworks@gmail.com. Never send your key file or its contents: nobody needs it but your phone.</p>
+</main>
+<footer>Duopoly: App Sales Tracker, by KGWorks · <a href="mailto:askkgworks@gmail.com">askkgworks@gmail.com</a></footer>
+</body>
+</html>

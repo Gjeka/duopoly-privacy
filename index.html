@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duopoly · Duopoly</title>
+<style>
+:root { color-scheme: light dark; --ground: #F6F4EE; --surface: #FFFFFF; --ink: #16181C; --muted: #555A63;
+  --line: #D6D1C5; --apple: #9A5800; --google: #0A6E80; }
+@media (prefers-color-scheme: dark) { :root { --ground: #121418; --surface: #1A1D22; --ink: #F4F1E8;
+  --muted: #B4BAC4; --line: #2A2E35; --apple: #FFB547; --google: #5CC8D6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; }
+header .brand { font: 700 1.1rem/1 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .08em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+h1, h2, h3 { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.25; }
+h1 { font-size: 1.75rem; margin: 2rem 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+#apple { color: var(--apple); } #google { color: var(--google); }
+a { color: var(--google); }
+code { font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 .25em; }
+footer { color: var(--muted); font-size: .9rem; padding-bottom: 3rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">DUOPOLY</a><nav><a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a> <a href="setup.html">Connect a store</a></nav></header>
+<main>
+<h1>Duopoly: App Sales Tracker</h1>
+<p>Both stores, one total. App Store and Google Play downloads and proceeds in one place, totalled in your own currency. No server: your phone talks straight to Apple and Google with your own keys.</p>
+<ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="support.html">Support</a></li><li><a href="setup.html">Connect a store</a></li></ul>
+</main>
+<footer>Duopoly: App Sales Tracker, by KGWorks · <a href="mailto:askkgworks@gmail.com">askkgworks@gmail.com</a></footer>
+</body>
+</html>

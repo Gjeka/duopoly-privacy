@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Duopoly</title>
+<style>
+:root { color-scheme: light dark; --ground: #F6F4EE; --surface: #FFFFFF; --ink: #16181C; --muted: #555A63;
+  --line: #D6D1C5; --apple: #9A5800; --google: #0A6E80; }
+@media (prefers-color-scheme: dark) { :root { --ground: #121418; --surface: #1A1D22; --ink: #F4F1E8;
+  --muted: #B4BAC4; --line: #2A2E35; --apple: #FFB547; --google: #5CC8D6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; }
+header .brand { font: 700 1.1rem/1 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .08em; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+h1, h2, h3 { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.25; }
+h1 { font-size: 1.75rem; margin: 2rem 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+#apple { color: var(--apple); } #google { color: var(--google); }
+a { color: var(--google); }
+code { font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 .25em; }
+footer { color: var(--muted); font-size: .9rem; padding-bottom: 3rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">DUOPOLY</a><nav><a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a> <a href="setup.html">Connect a store</a></nav></header>
+<main>
+<h1>Support</h1>
+<p>Questions, problems or ideas: write to <strong>askkgworks@gmail.com</strong>. Never send a key file or its contents: nobody needs it but your phone.</p>
+<h2>Connecting a store</h2>
+<p>The <a href="setup.html">setup page</a> has every step the app shows, for doing them on a computer. "Send these steps to my computer" in the app sends the same steps with a link to that page.</p>
+<ul><li><strong>Apple says the key can't read sales</strong>: the key must be a Team key with the Sales role (Users and Access › Integrations › App Store Connect API › Team Keys). Individual keys can't read sales reports.</li><li><strong>Apple doesn't know the vendor number</strong>: it's in Payments and Financial Reports, under your name at the top left.</li><li><strong>Google Cloud won't make a JSON key</strong>: Google Workspace organisations made since May 2024 block it. Make the Cloud project while signed in with a personal Gmail account, or turn the policy off for the project if you administer the organisation (<a href="setup.html#google">steps</a>).</li><li><strong>Google says the permissions aren't there yet</strong>: Play can take up to a day to apply an invite. Duopoly keeps checking.</li><li><strong>No Copy Cloud Storage URI button in Play Console</strong>: Play makes the reports folder once an app is live in production. Connect the App Store meanwhile and add Google Play later from Settings › Stores.</li></ul>
+<h2>The numbers</h2>
+<ul><li><strong>Yesterday shows nothing yet</strong>: each store publishes a day's numbers a day late, usually in the morning (Pacific Time for Apple). Pull down on Today to look again.</li><li><strong>EST beside Google's money</strong>: Google's daily files have no fee, so Duopoly estimates it (15% by default; Settings › Google's fee for estimates). The month's earnings report replaces the estimate and the number turns FINAL.</li><li><strong>A total is a cent off the rows</strong>: each row is converted on its own and the total once, so rounding can differ by a cent.</li><li><strong>An app shows twice</strong>: Duopoly joins the App Store and Google Play rows of an app by its name. If the names differ, join them by hand on the app's page.</li></ul>
+<h2>Widgets</h2>
+<p>Add the widget from the Home Screen's widget gallery (long-press the Home Screen). It shows the last numbers the app saved and reloads after each store's usual landing time; open the app to refresh it now. On the free version, iPhone and iPad's medium, large and Lock Screen widgets show a Pro card instead of numbers, and Android's widget shows the small layout, with a PRO tag, at any size.</p>
+<h2>Pro</h2>
+<ul><li><strong>Bought Pro on another device</strong>: Settings › Pro › Restore purchase, signed in to the same store account.</li><li><strong>The purchase is waiting</strong>: some payments (Ask to Buy, a pending card) finish later; Pro unlocks as soon as they do.</li><li><strong>Refunds</strong> come from the store you bought from (Apple's Report a Problem, or Google Play's order history).</li></ul>
+<h2>Your data</h2>
+<p>Everything stays on your phone: see the <a href="privacy.html">privacy policy</a>. Disconnecting a store in Settings › Stores deletes its key and reports; deleting the app deletes everything.</p>
+</main>
+<footer>Duopoly: App Sales Tracker, by KGWorks · <a href="mailto:askkgworks@gmail.com">askkgworks@gmail.com</a></footer>
+</body>
+</html>
